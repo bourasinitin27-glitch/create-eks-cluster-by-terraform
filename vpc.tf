@@ -1,7 +1,7 @@
 module "vpc" {
   source = "terraform-aws-modules/vpc/aws"
 
-  name = local.name
+  Name = local.vpc_name
   cidr = local.vpc_cidr
 
   azs             = local.azs
